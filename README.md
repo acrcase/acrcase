@@ -11,8 +11,4 @@
 
 <br>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/acrcase/acrcase/output/snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/acrcase/acrcase/output/snake.svg">
-  <img alt="Contribution graph eaten by a snake" src="https://raw.githubusercontent.com/acrcase/acrcase/output/snake.svg" width="100%">
-</picture>
+<img src="profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D contribution graph">
