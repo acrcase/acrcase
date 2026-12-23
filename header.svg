@@ -61,6 +61,7 @@
   </g>
 
   <!-- puzzle board -->
+  <g clip-path="url(#card)">
   <g transform="translate(968 52)">
     <rect x="-18" y="-18" width="252" height="252" rx="30" fill="#ffffff" fill-opacity=".035" stroke="#ffffff" stroke-opacity=".08"/>
     <g>
@@ -74,5 +75,6 @@
       <rect class="t d1" x="76"  y="152" width="64" height="64" rx="16" fill="#a77bff"/>
       <rect class="t d2" x="152" y="152" width="64" height="64" rx="16" fill="#4fc3f7"/>
     </g>
+  </g>
   </g>
 </svg>
