@@ -1,44 +1,57 @@
-<p align="center">
-  <img src="header.svg" alt="Enes Acar — vibecoder, games and everyday tools" width="100%">
-</p>
+<img src="header.svg" width="100%" alt="Enes Acar: mobile games and small, sharp tools">
 
-<p align="center">
-  <a href="https://github.com/acrcase">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=900&color=C9CFDA&center=true&vCenter=true&width=640&lines=I+vibe-code+games+and+apps;Puzzle+%26+arcade+games+for+your+phone;Small+tools+for+everyday+life;Systems+that+watch+the+markets+for+me;From+idea+to+playable+in+a+weekend" alt="Typing animation">
-  </a>
-</p>
+Hi, I'm Enes. I make **mobile puzzle and arcade games**, and **small tools** I actually use every day.
+I work with AI agents as my team: I design, steer and test, and they help me write the code.
 
-## 👋 About me
+## ⭐ Featured
 
-I'm a **vibecoder**: I describe what I want, steer AI agents, and ship real things. Most of my time goes into two worlds:
+<table>
+  <tr>
+    <td width="36%" valign="top">
+      <a href="https://github.com/acrcase/buds6pro-for-mac">
+        <img src="https://raw.githubusercontent.com/acrcase/buds6pro-for-mac/main/docs/dark.png" alt="buds6pro for mac panel">
+      </a>
+    </td>
+    <td valign="top">
+      <img src="https://raw.githubusercontent.com/acrcase/buds6pro-for-mac/main/docs/icon.png" width="64" alt="">
+      <h3>buds6pro for mac</h3>
+      <p>A native macOS menu bar app for the <b>Redmi Buds 6 Pro</b>. Xiaomi has a phone app but nothing for the Mac, so I built one that talks to the buds directly over Bluetooth.</p>
+      <ul>
+        <li>Battery for each earbud and the case</li>
+        <li>Noise cancelling, transparency, off</li>
+        <li>A live 3D model of the case and buds</li>
+        <li>Volume and now playing: Spotify, Apple Music, YouTube</li>
+      </ul>
+      <p><sub>Swift · SwiftUI · SceneKit · IOBluetooth · zero dependencies</sub></p>
+      <p>
+        <a href="https://github.com/acrcase/buds6pro-for-mac/releases/latest"><img src="https://img.shields.io/badge/Download-for%20Mac-0a84ff?style=for-the-badge&logo=apple&logoColor=white" alt="Download for Mac"></a>
+        <a href="https://github.com/acrcase/buds6pro-for-mac"><img src="https://img.shields.io/badge/Source-code-24292f?style=for-the-badge&logo=github&logoColor=white" alt="Source code"></a>
+      </p>
+    </td>
+  </tr>
+</table>
 
-- 🎮 **Games**: mobile puzzle and arcade games, built for feel as much as for features.
-- 🧰 **Everyday programs & systems**: tools I actually use daily, like portfolio and market trackers and small automations.
+## 🧭 What I build
 
-## 🛠 Toolbox
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h3>🎮 Games</h3>
+      Mobile puzzle and arcade games for iOS and Android. I care most about <b>game feel</b>: timing, motion and the tiny details that make a tap satisfying.
+    </td>
+    <td width="33%" valign="top">
+      <h3>🧰 Tools</h3>
+      Small apps that fix one annoying thing well, like getting my earbuds to work properly on a Mac. Native, fast, no bloat.
+    </td>
+    <td width="33%" valign="top">
+      <h3>⚙️ How I work</h3>
+      Claude Code and a team of AI agents. Nothing is done until it is tested.
+    </td>
+  </tr>
+</table>
 
-<p>
-  <img src="https://skillicons.dev/icons?i=flutter,dart,unity,cs,ts,react,python,firebase,swift,vscode&perline=10" alt="Flutter, Dart, Unity, C#, TypeScript, React, Python, Firebase, Swift, VS Code">
-</p>
+## 🛠 Stack
 
-| | |
-| --- | --- |
-| **Games** | Flutter + Flame · Unity (C#) |
-| **Apps** | Flutter · React + TypeScript + Capacitor |
-| **Workflow** | Claude Code · AI agent teams · automated tests before "done" |
+<a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=flutter,dart,unity,cs,swift,ts,react,firebase&perline=8" alt="Flutter, Dart, Unity, C#, Swift, TypeScript, React, Firebase"></a>
 
-## 🎯 What I care about
-
-- **Game feel:** motion, timing and tiny details that make a screen feel alive.
-- **Prove it works:** I test what I ship and measure instead of guessing.
-- **Small and sharp:** the least code that does the job well.
-
-## 🚀 Right now
-
-- 🕹 Polishing mobile games toward release
-- 📈 Making my own daily tools smarter
-- 🌍 Learning something new every week
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:05060a,100:2b2f3a&height=110&section=footer" width="100%" alt="">
-</p>
+<sub>Games: Flutter + Flame, Unity (C#) · Apps: Flutter, Swift, React + TypeScript + Capacitor · Backend: Firebase</sub>
